@@ -1,0 +1,11 @@
+/// <reference types="node" />
+
+declare namespace NodeJS {
+  interface ProcessEnv {
+    NODE_ENV: 'development' | 'production' | 'test';
+  }
+}
+
+interface Window {
+  __PINIA_STATE__?: string;
+}

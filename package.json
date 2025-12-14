@@ -1,0 +1,47 @@
+{
+  "name": "vue2-ssr-demo",
+  "version": "1.0.0",
+  "description": "Vue 2.7 SSR Demo with rspack, Vue Router, Pinia, TypeScript and SCSS",
+  "scripts": {
+    "dev": "tsx server.ts",
+    "build": "node scripts/build.cjs",
+    "build:client": "node scripts/build.cjs client",
+    "build:server": "node scripts/build.cjs server",
+    "start": "cross-env NODE_ENV=production node dist/server/server.cjs",
+    "lint": "eslint src --ext .ts,.vue --fix",
+    "format": "prettier --write \"src/**/*.{ts,vue,scss}\""
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "pinia": "^2.1.7",
+    "vue": "^2.7.16",
+    "vue-router": "^3.6.5",
+    "vue-server-renderer": "^2.7.16"
+  },
+  "devDependencies": {
+    "@rspack/cli": "^1.1.6",
+    "@rspack/core": "^1.1.6",
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.10.0",
+    "@typescript-eslint/eslint-plugin": "^6.13.0",
+    "@typescript-eslint/parser": "^6.13.0",
+    "cross-env": "^7.0.3",
+    "css-loader": "^6.8.1",
+    "eslint": "^8.55.0",
+    "eslint-plugin-vue": "^9.19.2",
+    "mini-css-extract-plugin": "^2.7.6",
+    "prettier": "^3.1.0",
+    "sass": "^1.69.5",
+    "sass-loader": "^13.3.2",
+    "tsx": "^4.6.2",
+    "typescript": "^5.3.2",
+    "vue-loader": "^15.11.1",
+    "vue-style-loader": "^4.1.3",
+    "vue-template-compiler": "^2.7.16",
+    "webpack-dev-middleware": "^7.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "packageManager": "pnpm@8.15.0"
+}
